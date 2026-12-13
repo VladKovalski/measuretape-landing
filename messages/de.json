@@ -17,19 +17,19 @@
   "hero": {
     "label": "AR + LIDAR · PRÄZISIONSWERKZEUG",
     "title": "Kein Maßband?\nNimm dein iPhone.",
-    "subtitle": "Kamera ausrichten und zwei Punkte antippen, schon hast du die Länge. Die App misst auch Flächen und Winkel und scannt Räume.",
-    "primaryCta": "Kostenlos im App Store",
+    "subtitle": "Tippe im Kamerabild auf zwei Punkte, um die Länge zu messen. Das geht auch offline direkt auf deinem iPhone.",
+    "primaryCta": "Im App Store laden",
     "secondaryCta": "So funktioniert's",
-    "trust": "4,3 im US-App-Store · ab iOS 16.6"
+    "trust": "4,3 bei 3.498 Bewertungen im US-App-Store · iOS 16.6+"
   },
   "socialProof": {
     "ratingHeadline": "Für den Moment, in dem du sofort eine Zahl brauchst und das Maßband in der Garage liegt.",
     "stat1": {
-      "value": "5.500+",
-      "label": "Bewertungen im App Store"
+      "value": "3.498",
+      "label": "Bewertungen im US-App-Store"
     },
     "stat2": {
-      "value": "20",
+      "value": "22",
       "label": "Unterstützte Sprachen"
     },
     "stat3": {
@@ -198,7 +198,7 @@
   },
   "howItWorks": {
     "kicker": "So funktioniert's",
-    "title": "Drei Tipps zur Messung",
+    "title": "In drei Schritten messen",
     "steps": {
       "open": {
         "title": "Öffnen & zielen",
@@ -233,7 +233,7 @@
     "pro": {
       "label": "02 / Einmal zahlen",
       "name": "Ruler Pro",
-      "tagline": "Für alle, die lieber einmal zahlen und keine Werbung sehen wollen.",
+      "tagline": "Einmal zahlen und alle Werkzeuge nutzen, auch Raumplanung und Export. Ohne Werbung und ohne Abo.",
       "bullets": [
         "Ein Kauf, kein Abo",
         "Keine Werbung",
@@ -295,6 +295,18 @@
       {
         "q": "Sammelt die App Tracking-Daten?",
         "a": "Die kostenlose Version zeigt Werbung, die Kennungen nutzen kann, wenn du das Tracking erlaubst, sobald iOS danach fragt. Ruler Pro hat keine Werbung. Details stehen im Datenschutzlabel im App Store und in unserer Datenschutzerklärung."
+      },
+      {
+        "q": "Welche Dateiformate kann ich exportieren?",
+        "a": "Wähle PDF für den Grundriss mit Maßen und Materialbedarf oder PNG für ein Bild. CSV und DXF sind ebenfalls verfügbar. Einen LiDAR-Scan kannst du als 3D-Modell im USDZ-Format exportieren. Für den Export kann in Ruler AR ein Abo nötig sein."
+      },
+      {
+        "q": "Wie kalibriere ich das Maßband?",
+        "a": "Miss bei gutem Licht einen Gegenstand, dessen Länge du kennst. Bleib dabei innerhalb von etwa 5 m. Gib zur Kalibrierung die tatsächliche Länge ein. Der Korrekturbereich von ±5 % sagt nichts über die Messgenauigkeit aus."
+      },
+      {
+        "q": "Kann ich eine Wandlänge nach dem Speichern ändern?",
+        "a": "Ja. Öffne den gespeicherten, von Hand erstellten Grundriss und gib die neue Wandlänge ein. In der 3D-Drahtgitteransicht kannst du die Form auch ohne LiDAR prüfen."
       }
     ]
   },
@@ -352,7 +364,8 @@
     "message": "Wir verwenden Cookies und Analyse-Tools (Google Analytics, Microsoft Clarity), um die Nutzung der Website zu verstehen.",
     "accept": "Akzeptieren",
     "reject": "Ablehnen",
-    "privacy": "Datenschutzerklärung",
-    "manage": "Cookie-Einstellungen"
+    "privacy": "Datenschutz",
+    "manage": "Cookie-Einstellungen",
+    "short": "Analyse-Cookies erlauben?"
   }
 }

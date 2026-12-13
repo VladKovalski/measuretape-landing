@@ -14,18 +14,18 @@ export function Faq() {
     <section id="faq" className="section">
       <div className="container-x md:pl-12">
         <h2 className="title-xl max-w-3xl">{t('title')}</h2>
-        <div className="mt-12 max-w-4xl divide-y divide-line border-y border-line">
+        <div className="mt-8 max-w-4xl divide-y divide-line border-y border-line">
           {items.map((item, i) => {
             const isOpen = open === i;
             return (
               <div key={i}>
                 <button
                   type="button"
-                  className="flex w-full items-center justify-between gap-6 py-6 text-left"
+                  className="flex w-full items-center justify-between gap-4 py-4 text-start"
                   onClick={() => setOpen(isOpen ? null : i)}
                   aria-expanded={isOpen}
                 >
-                  <span className="font-display text-lg md:text-xl uppercase tracking-tightest pr-4">
+                  <span className="text-base font-semibold md:text-lg">
                     {item.q}
                   </span>
                   <span className={`text-amber text-2xl transition-transform ${isOpen ? 'rotate-45' : ''}`} aria-hidden>

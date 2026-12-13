@@ -17,19 +17,19 @@
   "hero": {
     "label": "AR + LIDAR · HASSAS ARAÇ SETİ",
     "title": "Metre yok mu?\niPhone'unu kullan.",
-    "subtitle": "Kamerayı yöneltin, iki noktaya dokunun, uzunluk ekranda. Alan ve açı da ölçer, odaları tarar.",
-    "primaryCta": "App Store'dan ücretsiz indir",
+    "subtitle": "Mesafeyi ölçmek için kamera görüntüsünde iki noktaya dokun. iPhone’un internet olmadan da ölçüm yapar.",
+    "primaryCta": "App Store’dan indir",
     "secondaryCta": "Nasıl çalıştığını gör",
-    "trust": "ABD App Store'da 4,3 puan · iOS 16.6 veya üzeri"
+    "trust": "ABD’de 3.498 değerlendirmede 4,3 puan · iOS 16.6+"
   },
   "socialProof": {
     "ratingHeadline": "Ölçüye hemen ihtiyacınız var ama metre garajda kaldıysa.",
     "stat1": {
-      "value": "5.500+",
-      "label": "App Store değerlendirmesi"
+      "value": "3.498",
+      "label": "ABD App Store’daki değerlendirme sayısı"
     },
     "stat2": {
-      "value": "20",
+      "value": "22",
       "label": "Desteklenen dil"
     },
     "stat3": {
@@ -198,7 +198,7 @@
   },
   "howItWorks": {
     "kicker": "Nasıl çalışır",
-    "title": "Ölçüme üç dokunuş",
+    "title": "Üç adımda ölçüm",
     "steps": {
       "open": {
         "title": "Aç ve yönelt",
@@ -233,7 +233,7 @@
     "pro": {
       "label": "02 / Tek ödeme",
       "name": "Ruler Pro",
-      "tagline": "Bir kez ödeyip reklamlardan kurtulmak isteyenler için.",
+      "tagline": "Tüm araçlar için bir kez öde. Oda planı ve dışa aktarma da dahil. Reklam ve abonelik yok.",
       "bullets": [
         "Tek satın alma, abonelik yok",
         "Reklam yok",
@@ -295,6 +295,18 @@
       {
         "q": "Uygulama takip verisi topluyor mu?",
         "a": "Ücretsiz sürümde reklam gösterilir; iOS sorduğunda izlemeye izin verirseniz reklamlar tanımlayıcıları kullanabilir. Ruler Pro'da reklam yoktur. Ayrıntılar App Store gizlilik etiketinde ve gizlilik politikamızda."
+      },
+      {
+        "q": "Hangi dosya biçimlerinde dışa aktarabilirim?",
+        "a": "Ölçüleri ve tahmini malzeme miktarlarını içeren plan için PDF, görsel için PNG seç. CSV ve DXF de kullanılabilir. LiDAR taramasını USDZ biçiminde 3D model olarak dışa aktarabilirsin. Ruler AR’da dışa aktarma için abonelik gerekebilir."
+      },
+      {
+        "q": "Metreyi nasıl kalibre ederim?",
+        "a": "İyi ışıkta, uzunluğunu bildiğin bir nesneyi en fazla 5 m uzaktan ölç. Kalibrasyon için gerçek uzunluğu gir. Ölçüm değerini ±%5 aralığında düzeltebilirsin. Bu aralık ölçüm doğruluğunu garanti etmez."
+      },
+      {
+        "q": "Kaydettikten sonra duvar uzunluğunu değiştirebilir miyim?",
+        "a": "Evet. Elle çizip kaydettiğin planı aç ve duvarın yeni uzunluğunu gir. LiDAR olmadan da odanın şeklini 3D tel kafes önizlemesinde kontrol edebilirsin."
       }
     ]
   },
@@ -352,7 +364,8 @@
     "message": "Sitenin nasıl kullanıldığını anlamak için çerezler ve analiz araçları (Google Analytics, Microsoft Clarity) kullanıyoruz.",
     "accept": "Kabul et",
     "reject": "Reddet",
-    "privacy": "Gizlilik Politikası",
-    "manage": "Çerez ayarları"
+    "privacy": "Gizlilik",
+    "manage": "Çerez ayarları",
+    "short": "Analiz çerezlerine izin verilsin mi?"
   }
 }

@@ -42,7 +42,7 @@ export function LanguageSwitcher({ locale }: { locale: Locale }) {
       {open && (
         <ul
           role="listbox"
-          className="absolute right-0 top-full mt-2 min-w-[160px] overflow-hidden rounded-2xl border border-line bg-bg/95 backdrop-blur shadow-2xl"
+          className="absolute end-0 top-full mt-2 max-h-[calc(100dvh-10rem)] w-48 overflow-y-auto rounded-2xl border border-line bg-bg/95 backdrop-blur shadow-2xl"
         >
           {locales.map((l) => {
             const href = `/${l}${stripped}/`;
@@ -59,7 +59,7 @@ export function LanguageSwitcher({ locale }: { locale: Locale }) {
                     l === locale ? 'bg-amber/10 text-amber' : 'text-ink/85 hover:bg-white/5'
                   }`}
                 >
-                  <span className="font-mono text-[10px] uppercase tracking-ruler mr-2 text-ink/50">{l}</span>
+                  <span className="font-mono text-[10px] uppercase tracking-ruler me-2 text-ink/60">{l}</span>
                   {t(l)}
                 </a>
               </li>

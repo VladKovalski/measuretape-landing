@@ -47,10 +47,12 @@ export function CookieConsent() {
       <button
         type="button"
         onClick={() => decideReopen(setChoice)}
-        className="fixed bottom-3 left-3 z-40 rounded-full border border-line bg-bg/80 px-3 py-1 font-mono text-[10px] uppercase tracking-ruler text-ink/45 backdrop-blur transition hover:text-amber hover:border-amber/40"
+        className="fixed bottom-2 left-1 z-40 rounded-full border border-line bg-bg/95 p-2 text-xs text-ink/75 transition hover:text-amber hover:border-amber/40 md:left-9"
         aria-label={t('manage')}
+        title={t('manage')}
       >
-        {t('manage')}
+        <span className="text-lg leading-none md:hidden" aria-hidden>⚙</span>
+        <span className="hidden md:inline">{t('manage')}</span>
       </button>
     );
   }
@@ -58,30 +60,32 @@ export function CookieConsent() {
   // No choice yet → consent banner.
   return (
     <div
+      id="cookie-consent"
       role="dialog"
       aria-live="polite"
       aria-label={t('manage')}
-      className="fixed inset-x-0 bottom-0 z-50 border-t border-line bg-bg/95 backdrop-blur px-4 py-4 md:px-8"
+      className="sticky bottom-0 z-50 -ml-[22px] border-t border-line bg-bg/95 backdrop-blur px-3 pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] md:-ml-10 md:px-10"
     >
-      <div className="mx-auto flex max-w-7xl flex-col gap-3 md:flex-row md:items-center md:justify-between">
-        <p className="text-sm text-ink/80 leading-relaxed max-w-2xl">
-          {t('message')}{' '}
+      <div className="mx-auto flex max-w-7xl flex-col items-center gap-1.5 md:flex-row md:justify-between md:gap-4">
+        <p className="text-center text-xs text-ink/85 md:max-w-2xl md:text-start md:text-sm">
+          <span className="md:hidden">{t('short')}</span>
+          <span className="hidden md:inline">{t('message')}</span>{' '}
           <a href="/privacy-policy-3/" className="text-amber underline hover:no-underline">
             {t('privacy')}
           </a>
         </p>
-        <div className="flex shrink-0 gap-3">
+        <div className="grid w-full max-w-xs grid-cols-2 gap-2 md:w-auto md:shrink-0">
           <button
             type="button"
             onClick={() => decide('denied')}
-            className="rounded-full border border-line px-5 py-2 text-sm font-semibold text-ink/80 transition hover:border-ink/40"
+            className="rounded-full border border-ink/30 px-3 py-2 text-sm font-semibold text-ink transition hover:border-amber"
           >
             {t('reject')}
           </button>
           <button
             type="button"
             onClick={() => decide('granted')}
-            className="rounded-full bg-amber px-5 py-2 text-sm font-semibold text-black transition hover:bg-amber-soft"
+            className="rounded-full border border-ink/30 px-3 py-2 text-sm font-semibold text-ink transition hover:border-amber"
           >
             {t('accept')}
           </button>

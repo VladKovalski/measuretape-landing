@@ -14,7 +14,6 @@ const inter = Inter({ subsets: ['latin'], weight: ['300', '400', '500', '600', '
 const jetbrains = JetBrains_Mono({ subsets: ['latin'], weight: ['300', '400'], variable: '--font-jetbrains', display: 'swap', fallback: ['ui-monospace', 'monospace'] });
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
-import { MobileStickyCta } from '@/components/MobileStickyCta';
 import { JsonLd } from '@/components/JsonLd';
 import { Analytics } from '@/components/Analytics';
 import { CookieConsent } from '@/components/CookieConsent';
@@ -60,8 +59,7 @@ export async function generateMetadata({
       site: SITE.twitter,
       images: ['/og.png']
     },
-    robots: { index: true, follow: true },
-    other: { 'apple-itunes-app': 'app-id=1279285953, app-argument=https://measuretape.app/measure' }
+    robots: { index: true, follow: true }
   };
 }
 
@@ -91,7 +89,6 @@ export default async function LocaleLayout({
           <Header locale={locale as Locale} />
           <main>{children}</main>
           <Footer />
-          <MobileStickyCta />
           <JsonLd locale={locale as Locale} />
           <CookieConsent />
           <Analytics />

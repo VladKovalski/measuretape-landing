@@ -17,19 +17,19 @@
   "hero": {
     "label": "AR + LIDAR · ZESTAW PRECYZYJNY",
     "title": "Nie masz miarki?\nUżyj iPhone'a.",
-    "subtitle": "Wyceluj aparat i dotknij dwóch punktów, by poznać długość. Mierzy też powierzchnię, kąty i skanuje pomieszczenia.",
-    "primaryCta": "Pobierz za darmo w App Store",
+    "subtitle": "Dotknij dwóch punktów w podglądzie aparatu, aby zmierzyć odległość. iPhone wykonuje pomiar także bez internetu.",
+    "primaryCta": "Pobierz z App Store",
     "secondaryCta": "Zobacz, jak działa",
-    "trust": "Ocena 4,3 w amerykańskim App Store · iOS 16.6 lub nowszy"
+    "trust": "Średnia 4,3 z 3498 ocen w USA · iOS 16.6+"
   },
   "socialProof": {
     "ratingHeadline": "Gdy potrzebujesz wymiaru od razu, a miarka leży w garażu.",
     "stat1": {
-      "value": "5500+",
-      "label": "Ocen w App Store"
+      "value": "3498",
+      "label": "Ocen w amerykańskim App Store"
     },
     "stat2": {
-      "value": "20",
+      "value": "22",
       "label": "Obsługiwane języki"
     },
     "stat3": {
@@ -198,7 +198,7 @@
   },
   "howItWorks": {
     "kicker": "Jak to działa",
-    "title": "Trzy dotknięcia do pomiaru",
+    "title": "Pomiar w trzech krokach",
     "steps": {
       "open": {
         "title": "Otwórz i wyceluj",
@@ -233,7 +233,7 @@
     "pro": {
       "label": "02 / Jednorazowa płatność",
       "name": "Ruler Pro",
-      "tagline": "Dla tych, którzy wolą zapłacić raz i nie oglądać reklam.",
+      "tagline": "Płacisz raz za wszystkie narzędzia, w tym plany pomieszczeń i eksport. Bez reklam i subskrypcji.",
       "bullets": [
         "Jeden zakup, bez subskrypcji",
         "Bez reklam",
@@ -295,6 +295,18 @@
       {
         "q": "Czy aplikacja zbiera dane śledzenia?",
         "a": "Darmowa wersja wyświetla reklamy, które mogą korzystać z identyfikatorów, jeśli zgodzisz się na śledzenie, gdy zapyta o to iOS. Ruler Pro nie ma reklam. Szczegóły znajdziesz w etykiecie prywatności App Store i w naszej polityce prywatności."
+      },
+      {
+        "q": "W jakich formatach mogę zapisać wyniki?",
+        "a": "Wybierz PDF, aby zapisać plan z wymiarami i szacowaną ilością materiałów, albo PNG, aby zapisać obraz. Dostępne są też formaty CSV i DXF. Skan LiDAR możesz wyeksportować jako model 3D w formacie USDZ. Eksport w Ruler AR może wymagać subskrypcji."
+      },
+      {
+        "q": "Jak skalibrować miarkę?",
+        "a": "Przy dobrym oświetleniu zmierz przedmiot o znanej długości z odległości do około 5 m. Wpisz jego rzeczywistą długość, aby skalibrować miarkę. Zakres korekty wynosi ±5%. Nie określa on dokładności pomiaru."
+      },
+      {
+        "q": "Czy po zapisaniu planu mogę zmienić długość ściany?",
+        "a": "Tak. Otwórz ręcznie narysowany plan i wpisz nową długość ściany. Kształt pomieszczenia sprawdzisz na podglądzie modelu szkieletowego 3D, także bez czujnika LiDAR."
       }
     ]
   },
@@ -352,7 +364,8 @@
     "message": "Używamy plików cookie i narzędzi analitycznych (Google Analytics, Microsoft Clarity), aby rozumieć, jak korzystasz z witryny.",
     "accept": "Akceptuję",
     "reject": "Odrzuć",
-    "privacy": "Polityka prywatności",
-    "manage": "Ustawienia cookie"
+    "privacy": "Prywatność",
+    "manage": "Ustawienia cookie",
+    "short": "Zezwolić na analityczne cookies?"
   }
 }

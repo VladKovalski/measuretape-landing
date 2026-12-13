@@ -1,4 +1,5 @@
 import { ImageResponse } from 'next/og';
+import { APPS } from '@/lib/config';
 
 export const dynamic = 'force-static';
 export const alt = 'Ruler AR: AI Tape Measure App for iPhone';
@@ -85,7 +86,7 @@ export default async function OG() {
             textTransform: 'uppercase'
           }}
         >
-          <span>4.3★ · 3,486 reviews · 20 languages</span>
+          <span>{`${APPS.free.rating.toFixed(1)} · ${APPS.free.reviewCount.toLocaleString('en-US')} US ratings · 22 languages`}</span>
           <span style={{ color: '#ffb400' }}>Free on App Store</span>
         </div>
       </div>

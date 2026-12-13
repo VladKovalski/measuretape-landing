@@ -17,19 +17,19 @@
   "hero": {
     "label": "RA + LIDAR · KIT DE PRECISÃO",
     "title": "Sem trena?\nUse o iPhone.",
-    "subtitle": "Aponte a câmera e toque em dois pontos para ver o comprimento. Também mede área, ângulos e escaneia cômodos.",
-    "primaryCta": "Baixar grátis na App Store",
+    "subtitle": "Toque em dois pontos na tela da câmera para medir a distância. O iPhone faz a medição mesmo sem internet.",
+    "primaryCta": "Baixar na App Store",
     "secondaryCta": "Veja como funciona",
-    "trust": "Nota 4,3 na App Store dos EUA · iOS 16.6 ou mais recente"
+    "trust": "Nota 4,3 em 3.498 avaliações nos EUA · iOS 16.6+"
   },
   "socialProof": {
     "ratingHeadline": "Para quando você precisa da medida agora e a trena ficou na garagem.",
     "stat1": {
-      "value": "5.500+",
-      "label": "Avaliações na App Store"
+      "value": "3.498",
+      "label": "Avaliações na App Store dos EUA"
     },
     "stat2": {
-      "value": "20",
+      "value": "22",
       "label": "Idiomas suportados"
     },
     "stat3": {
@@ -198,7 +198,7 @@
   },
   "howItWorks": {
     "kicker": "Como funciona",
-    "title": "Três toques até a medição",
+    "title": "Meça em três etapas",
     "steps": {
       "open": {
         "title": "Abra e aponte",
@@ -233,7 +233,7 @@
     "pro": {
       "label": "02 / Pagamento único",
       "name": "Ruler Pro",
-      "tagline": "Para quem prefere pagar uma vez e ficar sem anúncios.",
+      "tagline": "Pague uma vez e use todas as ferramentas, inclusive plantas e exportações. Sem anúncios nem assinatura.",
       "bullets": [
         "Uma compra, sem assinatura",
         "Sem anúncios",
@@ -295,6 +295,18 @@
       {
         "q": "O app coleta dados de rastreamento?",
         "a": "A versão grátis mostra anúncios, que podem usar identificadores se você permitir o rastreamento quando o iOS perguntar. O Ruler Pro não tem anúncios. Os detalhes estão na etiqueta de privacidade da App Store e na nossa política de privacidade."
+      },
+      {
+        "q": "Em quais formatos posso exportar?",
+        "a": "Escolha PDF para a planta com medidas e estimativa de materiais ou PNG para uma imagem. Também há opções em CSV e DXF. Exporte o escaneamento feito com LiDAR em USDZ para obter um modelo 3D. A exportação no Ruler AR pode exigir assinatura."
+      },
+      {
+        "q": "Como faço para calibrar a trena?",
+        "a": "Com boa iluminação, meça um objeto de comprimento conhecido a uma distância de até cerca de 5 m. Digite o comprimento real para calibrar a trena. O ajuste pode chegar a ±5%. Essa faixa de correção não garante a precisão da medida."
+      },
+      {
+        "q": "Posso mudar o comprimento de uma parede depois de salvar?",
+        "a": "Sim. Abra a planta que você desenhou manualmente e digite o novo comprimento da parede. Confira o formato na prévia em 3D com linhas, mesmo sem LiDAR."
       }
     ]
   },
@@ -352,7 +364,8 @@
     "message": "Usamos cookies e análises (Google Analytics, Microsoft Clarity) para entender como o site é usado.",
     "accept": "Aceitar",
     "reject": "Recusar",
-    "privacy": "Política de Privacidade",
-    "manage": "Configurações de cookies"
+    "privacy": "Privacidade",
+    "manage": "Configurações de cookies",
+    "short": "Permitir cookies de análise?"
   }
 }

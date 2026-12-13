@@ -17,8 +17,8 @@ export function PhoneMockup({
       <img
         src={src}
         alt={alt}
-        width={828}
-        height={1472}
+        width={640}
+        height={1137}
         loading={priority ? 'eager' : 'lazy'}
         fetchPriority={priority ? 'high' : 'auto'}
         decoding={priority ? 'sync' : 'async'}

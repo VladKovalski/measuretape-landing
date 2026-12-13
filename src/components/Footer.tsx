@@ -5,6 +5,7 @@ import { SITE } from '@/lib/config';
 
 export function Footer() {
   const t = useTranslations('footer');
+  const [support, email] = t('support').split(/\s*[:：]\s*/);
   return (
     <footer className="border-t border-line">
       <div className="container-x py-16 md:pl-12">
@@ -17,16 +18,17 @@ export function Footer() {
           </div>
           <div className="md:text-center">
             <p className="font-mono text-[10px] uppercase tracking-ruler text-ink/50">
-              {t('support').split(':')[0]}
+              {support}
             </p>
             <a
-              href={`mailto:${t('support').split(': ')[1]}`}
+              href={`mailto:${email}`}
+              dir="ltr"
               className="mt-2 inline-block font-mono text-sm text-amber hover:underline"
             >
-              {t('support').split(': ')[1]}
+              {email}
             </a>
           </div>
-          <div className="md:text-right">
+          <div className="md:text-end">
             <a href="/privacy-policy-3/" className="block py-1 text-sm text-ink/80 hover:text-amber">
               {t('privacy')}
             </a>

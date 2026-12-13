@@ -6,15 +6,15 @@ export function SocialProof() {
   const tags = t.raw('useTags') as string[];
 
   return (
-    <section className="border-b border-line bg-white/[0.015] py-14">
+    <section className="border-b border-line bg-white/[0.015] py-8">
       <div className="container-x md:pl-12">
-        <div className="grid grid-cols-2 gap-y-8 md:grid-cols-4">
+        <div className="grid grid-cols-2 gap-5 md:grid-cols-4">
           {stats.map((k) => (
-            <div key={k} className="text-center md:text-left">
-              <div className="font-display text-3xl md:text-4xl text-amber tracking-tightest">
+            <div key={k} className="text-center md:text-start">
+              <div dir="ltr" className="font-display text-xl sm:text-2xl lg:text-4xl text-amber tracking-tightest">
                 {t(`${k}.value`)}
               </div>
-              <div className="mt-2 font-mono text-[10px] uppercase tracking-ruler text-ink/55">
+              <div className="mt-1 text-sm text-ink/75">
                 {t(`${k}.label`)}
               </div>
             </div>

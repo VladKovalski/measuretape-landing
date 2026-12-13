@@ -44,6 +44,7 @@ export function Analytics() {
 
   // App Store CTA click tracking — only forwards if a vendor is actually loaded.
   useEffect(() => {
+    if (!granted) return;
     const handler = (e: MouseEvent) => {
       const target = (e.target as HTMLElement | null)?.closest<HTMLElement>(
         '[data-event="app_store_click"]'
@@ -60,7 +61,7 @@ export function Analytics() {
     };
     document.addEventListener('click', handler);
     return () => document.removeEventListener('click', handler);
-  }, []);
+  }, [granted]);
 
   if (!granted || (!GA_ID && !CLARITY_ID)) return null;
 

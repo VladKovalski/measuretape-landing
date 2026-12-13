@@ -18,7 +18,7 @@ export function TwoApps() {
             return (
               <article
                 key={variant}
-                className={`card dim-corners flex flex-col gap-6 ${isPro ? 'border-amber/40 bg-amber/[0.04]' : ''}`}
+                className={`card dim-corners flex flex-col gap-6 ${isPro ? '' : 'border-amber/40 bg-amber/[0.04]'}`}
               >
                 <span className="corner tl" />
                 <span className="corner tr" />
@@ -37,7 +37,7 @@ export function TwoApps() {
                     {t(`${ns}.label`)}
                   </span>
                 </div>
-                <h3 className="font-display text-4xl md:text-5xl uppercase tracking-tightest">
+                <h3 className="font-display text-3xl lg:text-5xl uppercase tracking-tightest">
                   {t(`${ns}.name`)}
                 </h3>
                 <p className="body-muted">{t(`${ns}.tagline`)}</p>
@@ -51,12 +51,12 @@ export function TwoApps() {
                 </ul>
                 <div className="mt-auto pt-2">
                   <AppStoreBadge
-                    variant={isPro ? 'primary' : 'dark'}
+                    variant={isPro ? 'dark' : 'primary'}
                     app={variant}
                     source={`twoapps_${variant}`}
                     label={t(`${ns}.cta`)}
                   />
-                  <p className="mt-3 font-mono text-[10px] uppercase tracking-ruler text-ink/40">
+                  <p className="mt-3 text-sm text-ink/75">
                     {t(`${ns}.price`)}
                   </p>
                 </div>

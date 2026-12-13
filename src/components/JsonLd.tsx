@@ -55,7 +55,7 @@ export async function JsonLd({ locale }: { locale: Locale }) {
     installUrl: APPS[k].appStoreUrl,
     publisher: { '@type': 'Person', name: 'Vladislav Kovalski', email: 'vladkovalski@gmail.com' },
     author: { '@type': 'Person', name: 'Vladislav Kovalski' },
-    featureList: k === 'pro' ? ['AR camera measurement', 'Digital bubble level', 'No ads', 'One-time purchase'] : [
+    featureList: k === 'pro' ? ['AR camera measurement', 'Digital bubble level', 'Room Plan', 'Exports', 'No ads', 'One-time purchase'] : [
       'AR camera measurement (length, height, area, perimeter)',
       'LiDAR 3D room scanner (iPhone 12 Pro and newer)',
       'Manual floor plan builder (works without LiDAR)',
@@ -63,11 +63,12 @@ export async function JsonLd({ locale }: { locale: Locale }) {
       'Digital bubble level (vertical, horizontal, free-rotation)',
       'Touch Mode for sub-centimetre precision',
       'Material calculator (paint, tile, flooring, wallpaper, baseboard)',
-      'PDF export with floor plan and dimensions',
+      'PDF export with floor plan, dimensions and material estimates',
+      'PNG, CSV and DXF export',
       'USDZ 3D model export',
       'Project folders with notes and photos',
       'Auto-save drafts',
-      '20 language support'
+      '22 supported languages'
     ],
     audience: {
       '@type': 'PeopleAudience',

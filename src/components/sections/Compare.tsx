@@ -22,13 +22,19 @@ export function Compare() {
         <p className="mt-6 max-w-2xl body-muted text-lg">{t('intro')}</p>
 
         <div className="mt-12 overflow-x-auto rounded-3xl border border-line">
-          <table className="w-full min-w-[640px] border-collapse">
+          <table className="w-full min-w-[600px] border-collapse max-md:table-fixed">
+            <colgroup className="md:hidden">
+              <col className="w-[165px]" />
+              <col className="w-[96px]" />
+              <col />
+              <col />
+            </colgroup>
             <thead>
               <tr className="bg-white/[0.03]">
                 {headers.map((h, i) => (
                   <th
                     key={i}
-                    className={`px-4 md:px-6 py-5 text-left font-mono text-[10px] uppercase tracking-ruler ${
+                    className={`px-4 md:px-6 py-5 text-sm font-semibold ${i === 0 ? 'text-start' : 'text-center'} ${
                       i === 1 ? 'text-amber' : 'text-ink/60'
                     }`}
                   >
@@ -43,7 +49,7 @@ export function Compare() {
                   {row.map((cell, ci) => (
                     <td
                       key={ci}
-                      className={`px-4 md:px-6 py-4 text-center ${ci === 0 ? 'text-left' : ''} ${
+                      className={`px-4 md:px-6 py-4 ${ci === 0 ? 'text-start' : 'text-center'} ${
                         ci === 1 ? 'bg-amber/[0.04]' : ''
                       }`}
                     >
@@ -55,10 +61,8 @@ export function Compare() {
             </tbody>
           </table>
         </div>
-        <p className="mt-3 md:hidden font-mono text-[10px] uppercase tracking-ruler text-ink/40">
-          ← swipe →
-        </p>
-        <p className="mt-5 font-mono text-[10px] uppercase tracking-ruler text-ink/40">
+        <p aria-hidden className="mt-2 text-center text-amber md:hidden">↔</p>
+        <p className="mt-4 text-sm text-ink/75">
           {t('footnote')}
         </p>
       </div>

@@ -17,19 +17,19 @@
   "hero": {
     "label": "AR + LIDAR · PRECISION TOOLKIT",
     "title": "No tape measure?\nUse your iPhone.",
-    "subtitle": "Point the camera and tap two points to get a length. It also does area, angles and room scans.",
-    "primaryCta": "Download Free on App Store",
+    "subtitle": "Tap two points in the camera view to see the distance. Your iPhone measures it even when you’re offline.",
+    "primaryCta": "Download on the App Store",
     "secondaryCta": "See how it works",
-    "trust": "Rated 4.3 in the US App Store · iOS 16.6 or later"
+    "trust": "4.3 from 3,498 US ratings · iOS 16.6+"
   },
   "socialProof": {
     "ratingHeadline": "For when you need a number now and the tape is in the garage.",
     "stat1": {
-      "value": "5,500+",
-      "label": "App Store ratings"
+      "value": "3,498",
+      "label": "US App Store ratings"
     },
     "stat2": {
-      "value": "20",
+      "value": "22",
       "label": "Languages supported"
     },
     "stat3": {
@@ -198,7 +198,7 @@
   },
   "howItWorks": {
     "kicker": "How it works",
-    "title": "Three taps to a measurement",
+    "title": "Measure in three steps",
     "steps": {
       "open": {
         "title": "Open & aim",
@@ -233,7 +233,7 @@
     "pro": {
       "label": "02 / One payment",
       "name": "Ruler Pro",
-      "tagline": "For people who'd rather pay once and skip the ads.",
+      "tagline": "Pay once for all tools, including Room Plan and exports. No ads or subscriptions.",
       "bullets": [
         "One purchase, no subscription",
         "No ads",
@@ -295,6 +295,18 @@
       {
         "q": "Does the app collect tracking data?",
         "a": "The free version shows ads, which can use identifiers if you allow tracking when iOS asks. Ruler Pro has no ads. Details are in the App Store privacy label and our privacy policy."
+      },
+      {
+        "q": "Which file formats can I export?",
+        "a": "Choose PDF for a floor plan with dimensions and material estimates, or PNG for an image. CSV and DXF are also available. For a 3D model, export a LiDAR scan as USDZ. Exports may need a subscription in Ruler AR."
+      },
+      {
+        "q": "How do I calibrate the ruler?",
+        "a": "Measure an object of known length in good light, within about 5 m. Enter its actual length for calibration. You can adjust the reading by up to ±5%. Actual accuracy still depends on measuring conditions."
+      },
+      {
+        "q": "Can I change a wall length after saving?",
+        "a": "Yes. Open a saved manual plan and edit the wall length by entering a number. You can check the shape in a 3D wireframe preview without LiDAR."
       }
     ]
   },
@@ -352,7 +364,8 @@
     "message": "We use cookies and analytics (Google Analytics, Microsoft Clarity) to understand how the site is used.",
     "accept": "Accept",
     "reject": "Decline",
-    "privacy": "Privacy Policy",
-    "manage": "Cookie settings"
+    "privacy": "Privacy",
+    "manage": "Cookie settings",
+    "short": "Allow analytics cookies?"
   }
 }

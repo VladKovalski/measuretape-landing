@@ -17,19 +17,19 @@
   "hero": {
     "label": "AR + LIDAR · OUTILLAGE DE PRÉCISION",
     "title": "Pas de mètre ruban ?\nPrenez votre iPhone.",
-    "subtitle": "Pointez la caméra et touchez deux points pour obtenir une longueur. L'app calcule aussi les surfaces, les angles et scanne les pièces.",
-    "primaryCta": "Télécharger gratuitement",
+    "subtitle": "Touchez deux points dans le viseur pour mesurer une longueur. La mesure se fait sur votre iPhone, même hors ligne.",
+    "primaryCta": "Télécharger sur l’App Store",
     "secondaryCta": "Voir comment ça marche",
-    "trust": "Note de 4,3 sur l'App Store américain · iOS 16.6 ou plus récent"
+    "trust": "4,3 sur 3 498 notes aux États-Unis · iOS 16.6+"
   },
   "socialProof": {
     "ratingHeadline": "Pour quand il vous faut un chiffre tout de suite et que le mètre est au garage.",
     "stat1": {
-      "value": "5 500+",
-      "label": "notes sur l'App Store"
+      "value": "3 498",
+      "label": "Notes sur l’App Store américain"
     },
     "stat2": {
-      "value": "20",
+      "value": "22",
       "label": "Langues supportées"
     },
     "stat3": {
@@ -198,7 +198,7 @@
   },
   "howItWorks": {
     "kicker": "Comment ça marche",
-    "title": "Trois taps pour une mesure",
+    "title": "Mesurer en trois étapes",
     "steps": {
       "open": {
         "title": "Ouvrir & viser",
@@ -233,7 +233,7 @@
     "pro": {
       "label": "02 / Un seul paiement",
       "name": "Ruler Pro",
-      "tagline": "Pour ceux qui préfèrent payer une fois et se passer de publicités.",
+      "tagline": "Un seul achat donne accès à tous les outils, y compris les plans et les exports. Sans publicité ni abonnement.",
       "bullets": [
         "Un seul achat, sans abonnement",
         "Sans publicité",
@@ -295,6 +295,18 @@
       {
         "q": "L'app collecte-t-elle des données de tracking ?",
         "a": "La version gratuite affiche des publicités, qui peuvent utiliser des identifiants si vous autorisez le suivi quand iOS le demande. Ruler Pro n'a pas de publicité. Les détails figurent dans l'étiquette de confidentialité de l'App Store et dans notre politique de confidentialité."
+      },
+      {
+        "q": "Quels formats d’export sont disponibles ?",
+        "a": "Choisissez le PDF pour un plan avec les dimensions et une estimation des matériaux, ou le PNG pour une image. Les formats CSV et DXF sont aussi disponibles. Un scan LiDAR peut être exporté en modèle 3D au format USDZ. Dans Ruler AR, un abonnement peut être nécessaire pour exporter."
+      },
+      {
+        "q": "Comment étalonner le mètre ?",
+        "a": "Mesurez un objet de longueur connue sous un bon éclairage, à environ 5 m ou moins. Saisissez sa longueur réelle pour étalonner le mètre. La correction peut atteindre ±5 %. Cette plage ne garantit pas la précision de la mesure."
+      },
+      {
+        "q": "Puis-je modifier la longueur d’un mur après l’enregistrement ?",
+        "a": "Oui. Ouvrez le plan tracé à la main et saisissez la nouvelle longueur du mur. Vérifiez la forme dans l’aperçu filaire en 3D, même sans LiDAR."
       }
     ]
   },
@@ -352,7 +364,8 @@
     "message": "Nous utilisons des cookies et des outils d'analyse (Google Analytics, Microsoft Clarity) pour comprendre l'utilisation du site.",
     "accept": "Accepter",
     "reject": "Refuser",
-    "privacy": "Politique de confidentialité",
-    "manage": "Paramètres des cookies"
+    "privacy": "Confidentialité",
+    "manage": "Paramètres des cookies",
+    "short": "Autoriser les cookies d’analyse ?"
   }
 }

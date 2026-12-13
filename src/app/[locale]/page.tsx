@@ -17,10 +17,10 @@ export default function HomePage({ params: { locale } }: { params: { locale: str
       <Hero />
       <SocialProof />
       <Features />
-      <UseCases />
-      <Compare />
       <HowItWorks />
       <TwoApps />
+      <UseCases />
+      <Compare />
       <Testimonials />
       <Faq />
       <FinalCta />

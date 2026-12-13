@@ -17,19 +17,19 @@
   "hero": {
     "label": "AR + LIDAR · KIT DI PRECISIONE",
     "title": "Senza metro?\nUsa l'iPhone.",
-    "subtitle": "Punta la fotocamera e tocca due punti per avere la lunghezza. Misura anche aree, angoli e scansiona le stanze.",
-    "primaryCta": "Scarica gratis sull'App Store",
+    "subtitle": "Tocca due punti nell’inquadratura per misurare la distanza. La misurazione avviene sul tuo iPhone anche senza internet.",
+    "primaryCta": "Scarica dall’App Store",
     "secondaryCta": "Scopri come funziona",
-    "trust": "Valutazione 4,3 sull'App Store USA · iOS 16.6 o successivi"
+    "trust": "4,3 su 3.498 valutazioni negli USA · iOS 16.6+"
   },
   "socialProof": {
     "ratingHeadline": "Per quando ti serve una misura subito e il metro è in garage.",
     "stat1": {
-      "value": "5.500+",
-      "label": "Valutazioni sull'App Store"
+      "value": "3.498",
+      "label": "Valutazioni sull’App Store USA"
     },
     "stat2": {
-      "value": "20",
+      "value": "22",
       "label": "Lingue supportate"
     },
     "stat3": {
@@ -198,7 +198,7 @@
   },
   "howItWorks": {
     "kicker": "Come funziona",
-    "title": "Tre tocchi e hai la misura",
+    "title": "Misura in tre passaggi",
     "steps": {
       "open": {
         "title": "Apri e punta",
@@ -233,7 +233,7 @@
     "pro": {
       "label": "02 / Pagamento unico",
       "name": "Ruler Pro",
-      "tagline": "Per chi preferisce pagare una volta e non vedere pubblicità.",
+      "tagline": "Paghi una volta per tutti gli strumenti, comprese le planimetrie e le esportazioni. Senza pubblicità né abbonamenti.",
       "bullets": [
         "Un solo acquisto, nessun abbonamento",
         "Nessuna pubblicità",
@@ -295,6 +295,18 @@
       {
         "q": "L'app raccoglie dati di tracciamento?",
         "a": "La versione gratuita mostra pubblicità, che può usare identificatori se consenti il tracciamento quando iOS lo chiede. Ruler Pro non ha pubblicità. I dettagli sono nell'etichetta privacy dell'App Store e nella nostra informativa sulla privacy."
+      },
+      {
+        "q": "In quali formati posso esportare?",
+        "a": "Scegli PDF per la planimetria con misure e stima dei materiali oppure PNG per un’immagine. Sono disponibili anche CSV e DXF. Puoi esportare una scansione LiDAR come modello 3D in formato USDZ. In Ruler AR potrebbe servire un abbonamento per esportare."
+      },
+      {
+        "q": "Come si calibra il metro?",
+        "a": "Con una buona illuminazione, misura un oggetto di lunghezza nota da una distanza di circa 5 m o meno. Inserisci la lunghezza reale per calibrare il metro. Puoi correggere la lettura fino a ±5%. Questo intervallo di regolazione non garantisce la precisione della misura."
+      },
+      {
+        "q": "Posso cambiare la lunghezza di una parete dopo aver salvato?",
+        "a": "Sì. Apri la planimetria disegnata a mano e inserisci la nuova lunghezza della parete. Puoi controllare la forma nell’anteprima 3D a reticolo anche senza LiDAR."
       }
     ]
   },
@@ -352,7 +364,8 @@
     "message": "Usiamo cookie e strumenti di analisi (Google Analytics, Microsoft Clarity) per capire come viene usato il sito.",
     "accept": "Accetta",
     "reject": "Rifiuta",
-    "privacy": "Informativa sulla privacy",
-    "manage": "Impostazioni cookie"
+    "privacy": "Privacy",
+    "manage": "Impostazioni cookie",
+    "short": "Accetti i cookie di analisi?"
   }
 }
