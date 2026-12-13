@@ -22,7 +22,7 @@ export const APPS = {
     appStoreUrl: 'https://apps.apple.com/app/id1672750252',
     rating: 4.69,
     reviewCount: 13,
-    price: '2.99',
+    price: '11.99',
     edition: 'Pro Edition'
   }
 } as const;

@@ -159,7 +159,7 @@ sections.push(
 - **Supported devices**: iPhone Xs and newer, iPad Pro 2018+, iPad Air 2020+, iPad mini 6+. LiDAR features require iPhone 12 Pro/13 Pro/14 Pro/15 Pro/16 Pro/17 Pro, or iPad Pro 2020+, iPad Air M2+
 - **Languages**: 20 — EN, RU, DE, FR, ES, IT, PT, JA, KO, ZH, AR, TR, PL, NL, DA, NB, FI, EL, ID, MS
 - **App Store category**: Utilities (primary), Lifestyle
-- **Price model**: Ruler AR is free to download with ads. Length, area, angles, and the bubble level work without paying. Room scans, height, and plan export may need a subscription. Ruler Pro is a separate one-time purchase ($2.99 in the US), no ads, no subscription, store version 4.0, no LiDAR room scanning yet
+- **Price model**: Ruler AR is free to download with ads. Length, area, angles, and the bubble level work without paying. Room scans, height, and plan export may need a subscription. Ruler Pro is a separate one-time purchase ($11.99 in the US), no ads, no subscription, store version 5.3 with LiDAR room scanning
 - **Rating**: 4.34 stars from 3,498 ratings on the US App Store (checked 2026-11-08)
 - **Built on**: Apple ARKit + RoomPlan frameworks, SwiftUI
 - **Accuracy**: usually within a couple of centimetres indoors, in good light, up to about 5 metres; LiDAR models tend to do better; use a real tape before cutting anything

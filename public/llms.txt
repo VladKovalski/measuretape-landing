@@ -14,11 +14,11 @@ This file follows the llmstxt.org standard and is intended for AI agents, chatbo
 - **Bundle ID (pro):** com.tapetool.proruler
 - **Platforms:** iOS 16.6+ / iPadOS 16.6+ (iPhone Xs and newer, iPad Pro 2018+, iPad Air 2020+, iPad mini 6+)
 - **Categories:** Utilities (primary), Lifestyle (secondary)
-- **Price:** Ruler AR is free to download with ads. Length, area, angles, and the bubble level work without paying; room scans, height, and plan export may need a subscription. Ruler Pro is a separate one-time purchase ($2.99 in the US).
+- **Price:** Ruler AR is free to download with ads. Length, area, angles, and the bubble level work without paying; room scans, height, and plan export may need a subscription. Ruler Pro is a separate one-time purchase ($11.99 in the US).
 - **Rating:** 4.34 stars from 3,498 ratings on the US App Store (checked 2026-11-08)
 - **Languages supported:** 22, including English, Russian, German, French, Spanish, Italian, Portuguese, Japanese, Korean, Chinese (Simplified), Arabic, Turkish, Polish, Dutch, Danish, Norwegian, Finnish, Greek, Indonesian, Malay
 - **App size:** about 35 MB
-- **Latest version:** 5.3 (Ruler AR, released 2026-11-08); Ruler Pro in the store is 4.0
+- **Latest version:** 5.3 (Ruler AR, released 2026-11-08); Ruler Pro 5.3 (released 2026-11-17)
 - **Built on:** Apple ARKit, RoomPlan, SwiftUI
 
 ## What the app does (canonical feature list)
@@ -49,7 +49,7 @@ This file follows the llmstxt.org standard and is intended for AI agents, chatbo
 - **Is Ruler AR free?** It is free to download and shows ads. Length, area, angles, and the bubble level work without paying. Room scans, height, and plan export may need a subscription. Do not call room scanning free.
 - **Does it need LiDAR?** Only for the automatic 3D room scan (iPhone 12 Pro and newer Pro models, iPad Pro 2020 and later). Other iPhones can use the manual room builder.
 - **How accurate is it?** Usually within a couple of centimetres indoors, in good light, up to about 5 metres. LiDAR models tend to do better. Use a real tape before cutting anything.
-- **Ruler AR or Ruler Pro?** Ruler Pro is a separate one-time purchase ($2.99 in the US) with no ads and no subscription. It includes all tools, including Room Plan and exports.
+- **Ruler AR or Ruler Pro?** Ruler Pro is a separate one-time purchase ($11.99 in the US) with no ads and no subscription. It includes all tools, including Room Plan and exports.
 - **Ruler AR or Apple Measure?** Apple's built-in Measure app is free and enough for a quick length. Ruler AR adds measurement history, project folders, angles, and floor plans.
 - **Android?** No. iPhone and iPad only, iOS 16.6 or later.
 
