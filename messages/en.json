@@ -305,8 +305,8 @@
         "a": "Measure an object of known length in good light, within about 5 m. Enter its actual length for calibration. You can adjust the reading by up to ±5%. Actual accuracy still depends on measuring conditions."
       },
       {
-        "q": "Can I change a wall length after saving?",
-        "a": "Yes. Open a saved manual plan and edit the wall length by entering a number. You can check the shape in a 3D wireframe preview without LiDAR."
+        "q": "Can I change a room plan after saving?",
+        "a": "Yes, for rooms drawn without LiDAR. Open the saved plan, tap Edit walls and drag the corners. Wall lengths, area and perimeter update as you move them."
       }
     ]
   },

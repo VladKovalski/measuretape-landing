@@ -305,8 +305,8 @@
         "a": "Mide un objeto de longitud conocida con buena luz y a unos 5 m o menos. Introduce su longitud real para calibrar la cinta. Puedes ajustar la lectura hasta un ±5 %. Ese margen de ajuste no garantiza la precisión de la medida."
       },
       {
-        "q": "¿Puedo cambiar la longitud de una pared después de guardar el plano?",
-        "a": "Sí. Abre el plano que dibujaste a mano e introduce la nueva longitud de la pared. Puedes comprobar la forma en la vista 3D de líneas, incluso sin LiDAR."
+        "q": "¿Puedo cambiar un plano después de guardarlo?",
+        "a": "Sí, en las habitaciones dibujadas sin LiDAR. Abre el plano guardado, toca «Editar paredes» y arrastra las esquinas. Las longitudes, el área y el perímetro se actualizan al momento."
       }
     ]
   },

@@ -305,8 +305,8 @@
         "a": "Miss bei gutem Licht einen Gegenstand, dessen Länge du kennst. Bleib dabei innerhalb von etwa 5 m. Gib zur Kalibrierung die tatsächliche Länge ein. Der Korrekturbereich von ±5 % sagt nichts über die Messgenauigkeit aus."
       },
       {
-        "q": "Kann ich eine Wandlänge nach dem Speichern ändern?",
-        "a": "Ja. Öffne den gespeicherten, von Hand erstellten Grundriss und gib die neue Wandlänge ein. In der 3D-Drahtgitteransicht kannst du die Form auch ohne LiDAR prüfen."
+        "q": "Kann ich einen Raumplan nach dem Speichern ändern?",
+        "a": "Ja, bei Räumen, die ohne LiDAR gezeichnet wurden. Öffne den gespeicherten Plan, tippe auf „Wände bearbeiten“ und ziehe die Ecken. Wandlängen, Fläche und Umfang passen sich sofort an."
       }
     ]
   },

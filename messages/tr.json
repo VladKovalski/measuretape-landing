@@ -305,8 +305,8 @@
         "a": "İyi ışıkta, uzunluğunu bildiğin bir nesneyi en fazla 5 m uzaktan ölç. Kalibrasyon için gerçek uzunluğu gir. Ölçüm değerini ±%5 aralığında düzeltebilirsin. Bu aralık ölçüm doğruluğunu garanti etmez."
       },
       {
-        "q": "Kaydettikten sonra duvar uzunluğunu değiştirebilir miyim?",
-        "a": "Evet. Elle çizip kaydettiğin planı aç ve duvarın yeni uzunluğunu gir. LiDAR olmadan da odanın şeklini 3D tel kafes önizlemesinde kontrol edebilirsin."
+        "q": "Kaydettikten sonra oda planını değiştirebilir miyim?",
+        "a": "Evet, LiDAR olmadan çizilen odalarda. Kayıtlı planı açın, Edit walls'a dokunun ve köşeleri sürükleyin. Duvar uzunlukları, alan ve çevre anında güncellenir."
       }
     ]
   },

@@ -305,8 +305,8 @@
         "a": "Com boa iluminação, meça um objeto de comprimento conhecido a uma distância de até cerca de 5 m. Digite o comprimento real para calibrar a trena. O ajuste pode chegar a ±5%. Essa faixa de correção não garante a precisão da medida."
       },
       {
-        "q": "Posso mudar o comprimento de uma parede depois de salvar?",
-        "a": "Sim. Abra a planta que você desenhou manualmente e digite o novo comprimento da parede. Confira o formato na prévia em 3D com linhas, mesmo sem LiDAR."
+        "q": "Posso alterar uma planta depois de salvar?",
+        "a": "Sim, para cômodos desenhados sem LiDAR. Abra a planta salva, toque em Edit walls e arraste os cantos. Comprimentos, área e perímetro são atualizados na hora."
       }
     ]
   },

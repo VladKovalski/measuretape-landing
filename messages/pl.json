@@ -305,8 +305,8 @@
         "a": "Przy dobrym oświetleniu zmierz przedmiot o znanej długości z odległości do około 5 m. Wpisz jego rzeczywistą długość, aby skalibrować miarkę. Zakres korekty wynosi ±5%. Nie określa on dokładności pomiaru."
       },
       {
-        "q": "Czy po zapisaniu planu mogę zmienić długość ściany?",
-        "a": "Tak. Otwórz ręcznie narysowany plan i wpisz nową długość ściany. Kształt pomieszczenia sprawdzisz na podglądzie modelu szkieletowego 3D, także bez czujnika LiDAR."
+        "q": "Czy mogę zmienić plan pokoju po zapisaniu?",
+        "a": "Tak, w przypadku pokoi narysowanych bez LiDAR. Otwórz zapisany plan, stuknij Edit walls i przeciągnij narożniki. Długości ścian, powierzchnia i obwód aktualizują się od razu."
       }
     ]
   },

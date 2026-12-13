@@ -305,8 +305,8 @@
         "a": "Mesurez un objet de longueur connue sous un bon éclairage, à environ 5 m ou moins. Saisissez sa longueur réelle pour étalonner le mètre. La correction peut atteindre ±5 %. Cette plage ne garantit pas la précision de la mesure."
       },
       {
-        "q": "Puis-je modifier la longueur d’un mur après l’enregistrement ?",
-        "a": "Oui. Ouvrez le plan tracé à la main et saisissez la nouvelle longueur du mur. Vérifiez la forme dans l’aperçu filaire en 3D, même sans LiDAR."
+        "q": "Puis-je modifier un plan après l’avoir enregistré ?",
+        "a": "Oui, pour les pièces dessinées sans LiDAR. Ouvrez le plan enregistré, touchez « Modifier les murs » et faites glisser les coins. Les longueurs, la surface et le périmètre se mettent à jour en direct."
       }
     ]
   },

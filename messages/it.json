@@ -305,8 +305,8 @@
         "a": "Con una buona illuminazione, misura un oggetto di lunghezza nota da una distanza di circa 5 m o meno. Inserisci la lunghezza reale per calibrare il metro. Puoi correggere la lettura fino a ±5%. Questo intervallo di regolazione non garantisce la precisione della misura."
       },
       {
-        "q": "Posso cambiare la lunghezza di una parete dopo aver salvato?",
-        "a": "Sì. Apri la planimetria disegnata a mano e inserisci la nuova lunghezza della parete. Puoi controllare la forma nell’anteprima 3D a reticolo anche senza LiDAR."
+        "q": "Posso modificare una planimetria dopo averla salvata?",
+        "a": "Sì, per le stanze disegnate senza LiDAR. Apri la planimetria salvata, tocca Edit walls e trascina gli angoli. Lunghezze, area e perimetro si aggiornano subito."
       }
     ]
   },
