@@ -5,8 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build && node scripts/generate-llms-full.mjs && node scripts/generate-page-markdown.mjs",
-    "start": "next start",
-    "lint": "next lint"
+    "start": "next start"
   },
   "dependencies": {
     "next": "16.5.3",
