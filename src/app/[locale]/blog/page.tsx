@@ -118,10 +118,11 @@ const BLOG_META: Record<Locale, { title: string; description: string; kicker: st
 };
 
 export async function generateMetadata({
-  params: { locale }
+  params
 }: {
-  params: { locale: string };
+  params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
+  const { locale } = await params;
   if (!locales.includes(locale as Locale)) notFound();
   const m = BLOG_META[locale as Locale];
   const path = `/${locale}/blog/`;
@@ -143,7 +144,8 @@ export async function generateMetadata({
   };
 }
 
-export default function BlogIndex({ params: { locale } }: { params: { locale: string } }) {
+export default async function BlogIndex({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
   if (!locales.includes(locale as Locale)) notFound();
   setRequestLocale(locale);
   const m = BLOG_META[locale as Locale];

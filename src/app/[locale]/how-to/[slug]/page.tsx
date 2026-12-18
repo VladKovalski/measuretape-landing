@@ -27,10 +27,11 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({
-  params: { locale, slug }
+  params
 }: {
-  params: { locale: string; slug: string };
+  params: Promise<{ locale: string; slug: string }>;
 }): Promise<Metadata> {
+  const { locale, slug } = await params;
   if (!locales.includes(locale as Locale)) notFound();
   const item = getItem(slug);
   if (!item) notFound();
@@ -80,7 +81,8 @@ const SECTION_LABELS: Record<Locale, {
   ar: { why: 'لماذا تقيس هذا', need: 'ما تحتاجه', steps: 'خطوة بخطوة', tips: 'نصائح', mistakes: 'أخطاء شائعة', faq: 'أسئلة متكررة', related: 'أدلة ذات صلة', back: '← كل الأدلة', difficulty: 'الصعوبة', time: 'الوقت', cta: 'احصل على Ruler AR مجانًا', appCta: 'ابدأ القياس في 60 ثانية' }
 };
 
-export default function HowToPage({ params: { locale, slug } }: { params: { locale: string; slug: string } }) {
+export default async function HowToPage({ params }: { params: Promise<{ locale: string; slug: string }> }) {
+  const { locale, slug } = await params;
   if (!locales.includes(locale as Locale)) notFound();
   setRequestLocale(locale);
 

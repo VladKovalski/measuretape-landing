@@ -118,10 +118,11 @@ const INDEX_META: Record<Locale, { title: string; description: string; kicker: s
 };
 
 export async function generateMetadata({
-  params: { locale }
+  params
 }: {
-  params: { locale: string };
+  params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
+  const { locale } = await params;
   if (!locales.includes(locale as Locale)) notFound();
   const m = INDEX_META[locale as Locale];
   const path = `/${locale}/how-to/`;
@@ -143,7 +144,8 @@ export async function generateMetadata({
   };
 }
 
-export default function HowToIndex({ params: { locale } }: { params: { locale: string } }) {
+export default async function HowToIndex({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
   if (!locales.includes(locale as Locale)) notFound();
   setRequestLocale(locale);
   const m = INDEX_META[locale as Locale];

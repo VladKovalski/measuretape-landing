@@ -18,10 +18,11 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({
-  params: { locale, slug }
+  params
 }: {
-  params: { locale: string; slug: string };
+  params: Promise<{ locale: string; slug: string }>;
 }): Promise<Metadata> {
+  const { locale, slug } = await params;
   if (!locales.includes(locale as Locale)) notFound();
   const post = getPost(slug);
   if (!post) notFound();
@@ -73,7 +74,8 @@ const READ_TIME: Record<Locale, string> = {
   pl: 'min czytania', tr: 'dk okuma', ar: 'دقيقة قراءة'
 };
 
-export default function PostPage({ params: { locale, slug } }: { params: { locale: string; slug: string } }) {
+export default async function PostPage({ params }: { params: Promise<{ locale: string; slug: string }> }) {
+  const { locale, slug } = await params;
   if (!locales.includes(locale as Locale)) notFound();
   setRequestLocale(locale);
 
