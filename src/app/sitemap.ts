@@ -4,6 +4,8 @@ import { SITE } from '@/lib/config';
 import { POSTS } from '@/content/blog/posts';
 import { ITEMS as HOWTO_ITEMS } from '@/content/howto/items';
 
+export const dynamic = 'force-static';
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
   const entries: MetadataRoute.Sitemap = [];
