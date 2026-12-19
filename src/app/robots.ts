@@ -1,6 +1,8 @@
 import type { MetadataRoute } from 'next';
 import { SITE } from '@/lib/config';
 
+export const dynamic = 'force-static';
+
 /**
  * robots.txt, explicitly allow AI crawlers (GEO / Generative Engine Optimization).
  *
